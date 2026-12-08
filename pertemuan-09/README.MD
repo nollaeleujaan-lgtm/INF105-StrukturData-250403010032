@@ -1,3 +1,27 @@
+# MODUL PRAKTIKUM 09
+
+## Konstruksi Binary Tree Kustom & Algoritma Traversal (DFS & BFS)
+
+### Identitas Mahasiswa
+
+- Nama: Nola Novita Eleujaan
+- NIM: 250403010032
+- Kelas: (B) Struktur Data
+- Program Studi: Teknik Informatika
+- Universitas: Universitas PGRI Kanjuruhan Malang
+
+### Tujuan Praktikum
+
+Praktikum ini bertujuan untuk:
+
+1. Memahami konsep dan struktur data Binary Tree.
+2. Membuat struktur Binary Tree menggunakan Python.
+3. Memahami dan menerapkan algoritma DFS (Pre-Order, In-Order, dan Post-Order).
+4. Menerapkan algoritma BFS (Level-Order Traversal) menggunakan Queue.
+5. Memahami proses rekonstruksi Binary Tree berdasarkan urutan traversal.
+6. Menerapkan Binary Tree dalam studi kasus perhitungan ukuran direktori.
+7. Melakukan pengujian program menggunakan Unit Testing untuk memastikan setiap fungsi berjalan dengan benar.
+
 ### Pertanyaan Analisis 1: Kategori Binary Tree
 
 Berdasarkan pohon Binary Tree yang telah dibangun, pohon tersebut tidak termasuk kategori Full, Complete, Perfect, maupun Skewed Binary Tree.
@@ -67,3 +91,13 @@ Berdasarkan hasil pengujian, diperoleh:
 **Kesimpulan:**
 
 Berdasarkan hasil pengujian, seluruh 5 test berhasil dijalankan tanpa ditemukan kesalahan. Hal ini menunjukkan bahwa fungsi-fungsi Binary Tree yang telah dibuat berjalan sesuai dengan hasil yang diharapkan.
+
+## Dokumentasi Hasil Praktikum
+
+### 1. Hasil Eksekusi Program
+
+![Hasil Program](hasil_program.png)
+
+### 2. Hasil Unit Testing
+
+![Hasil Unit Testing](hasil_unittest.png)
